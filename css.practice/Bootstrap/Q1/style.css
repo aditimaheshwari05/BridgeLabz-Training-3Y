@@ -1,0 +1,29 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    padding: 100px 20px;
+    min-height: 400px;
+}
+
+/* Service Cards */
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}

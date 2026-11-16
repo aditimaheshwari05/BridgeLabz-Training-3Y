@@ -1,0 +1,27 @@
+
+/* Profile Image */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 550px;
+}
+
+/* Button Hover Effect */
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* About Section */
+section {
+    border-radius: 10px;
+}

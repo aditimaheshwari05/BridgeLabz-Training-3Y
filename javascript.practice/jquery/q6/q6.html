@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Subscription</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q6.js" defer></script>
+    <style>
+        .topic {
+            padding: 10px;
+            margin: 8px;
+            background: #eeeeee;
+        }
+
+        button {
+            margin: 5px;
+        }
+
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Event Subscription Panel</h1>
+
+    <button id="subscribe">Subscribe</button>
+    <button id="unsubscribe">Unsubscribe</button>
+
+    <h2>Subscription Topics</h2>
+
+    <div id="topics">
+        <div class="topic">Technology <button class="remove">Remove</button></div>
+        <div class="topic">Education <button class="remove">Remove</button></div>
+        <div class="topic">Sports <button class="remove">Remove</button></div>
+        <div class="topic">Entertainment <button class="remove">Remove</button></div>
+        <div class="topic">Science <button class="remove">Remove</button></div>
+    </div>
+
+    <input type="text" id="newTopic" placeholder="Enter new topic">
+    <button id="addTopic">Add Topic</button>
+
+    <p id="message"></p>
+</body>
+</html>

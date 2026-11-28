@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Blog Posts</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q8.js" defer></script>
+    <style>
+        .post {
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid gray;
+        }
+
+        .tag {
+            color: blue;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .highlight {
+            background: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>Blog Management</h1>
+
+    <button id="addPost">Add New Post</button>
+    <button id="featuredPost">Prepend Featured Post</button>
+    <button id="removePost">Remove Last Post</button>
+    <button id="highlight">Highlight Keywords</button>
+
+    <div id="posts">
+        <article class="post">
+            <h2>Introduction to JavaScript</h2>
+            <p>JavaScript makes websites interactive.</p>
+        </article>
+
+        <article class="post">
+            <h2>Learning HTML</h2>
+            <p>HTML provides structure to web pages.</p>
+        </article>
+
+        <article class="post">
+            <h2>CSS Basics</h2>
+            <p>CSS makes websites attractive.</p>
+        </article>
+
+        <article class="post">
+            <h2>Introduction to jQuery</h2>
+            <p>jQuery simplifies JavaScript programming.</p>
+        </article>
+
+        <article class="post">
+            <h2>Learning Python</h2>
+            <p>Python is useful for programming and data science.</p>
+        </article>
+    </div>
+</body>
+</html>

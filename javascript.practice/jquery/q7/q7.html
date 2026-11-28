@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Courses</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q7.js" defer></script>
+    <style>
+        .course {
+            padding: 12px;
+            margin: 8px;
+            background: #eeeeee;
+        }
+
+        .match {
+            background: yellow;
+            font-weight: bold;
+        }
+
+        #count {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Search Courses</h1>
+
+    <input type="text" id="search" placeholder="Search courses">
+    <button id="clear">Clear Search</button>
+
+    <p id="count">Total Courses: 5</p>
+
+    <div id="courses">
+        <div class="course">Java Programming</div>
+        <div class="course">Python Programming</div>
+        <div class="course">Web Development</div>
+        <div class="course">Data Science</div>
+        <div class="course">Machine Learning</div>
+    </div>
+</body>
+</html>

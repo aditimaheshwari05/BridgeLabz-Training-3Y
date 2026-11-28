@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Team Members Directory</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q5.js" defer></script>
+    <style>
+        .department {
+            padding: 15px;
+            border: 1px solid gray;
+            margin: 15px;
+        }
+
+        .employee {
+            padding: 10px;
+            margin: 5px;
+            background: #eeeeee;
+        }
+
+        .contact {
+            display: none;
+        }
+
+        .highlight {
+            background: lightgreen;
+        }
+
+        .selected {
+            background: lightblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Team Members Directory</h1>
+
+    <button id="collapse">Collapse Team</button>
+    <button id="expand">Expand Team</button>
+    <button id="random">Select Random Employee</button>
+
+    <div id="team">
+
+        <section class="department">
+            <h2 class="departmentName">Development Department</h2>
+
+            <div class="employee" data-name="Manager">
+                <h3 class="manager">John - Manager</h3>
+                <p class="contact">Email: john@example.com</p>
+            </div>
+
+            <div class="employee" data-manager="John">
+                <h3>David - Developer</h3>
+                <p class="contact">Email: david@example.com</p>
+            </div>
+
+            <div class="employee" data-manager="John">
+                <h3>Emma - Designer</h3>
+                <p class="contact">Email: emma@example.com</p>
+            </div>
+        </section>
+
+        <section class="department">
+            <h2 class="departmentName">Marketing Department</h2>
+
+            <div class="employee" data-name="Manager">
+                <h3 class="manager">Sarah - Manager</h3>
+                <p class="contact">Email: sarah@example.com</p>
+            </div>
+
+            <div class="employee" data-manager="Sarah">
+                <h3>Alex - Marketer</h3>
+                <p class="contact">Email: alex@example.com</p>
+            </div>
+
+            <div class="employee" data-manager="Sarah">
+                <h3>Mike - Content Writer</h3>
+                <p class="contact">Email: mike@example.com</p>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{
+    "users": [
+        {
+            "id": "1",
+            "name": "Aarav Sharma",
+            "email": "aarav@example.com"
+        },
+        {
+            "id": "2",
+            "name": "Priya Verma",
+            "email": "priya@example.com"
+        },
+        {
+            "id": "3",
+            "name": "Rahul Singh",
+            "email": "rahul@example.com"
+        },
+        {
+            "id": "4",
+            "name": "Neha Gupta",
+            "email": "neha@example.com"
+        },
+        {
+            "id": "5",
+            "name": "Rohan Mehta",
+            "email": "rohan@example.com"
+        }
+    ],
+    "orders": [
+        {
+            "id": "1",
+            "item": "Laptop",
+            "amount": 55000
+        },
+        {
+            "id": "2",
+            "item": "Mobile",
+            "amount": 20000
+        },
+        {
+            "id": "3",
+            "item": "Keyboard",
+            "amount": 1200
+        },
+        {
+            "id": "4",
+            "item": "Mouse",
+            "amount": 700
+        },
+        {
+            "id": "5",
+            "item": "Headphones",
+            "amount": 1500
+        }
+    ],
+    "products": [
+        {
+            "id": "1",
+            "name": "Laptop",
+            "price": 55000
+        },
+        {
+            "id": "2",
+            "name": "Mobile",
+            "price": 20000
+        },
+        {
+            "id": "3",
+            "name": "Keyboard",
+            "price": 1200
+        },
+        {
+            "id": "4",
+            "name": "Mouse",
+            "price": 700
+        },
+        {
+            "id": "5",
+            "name": "Headphones",
+            "price": 1500
+        }
+    ]
+}

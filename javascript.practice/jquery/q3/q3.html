@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive FAQ</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q3.js" defer></script>
+    <style>
+        .question {
+            padding: 12px;
+            background: #eeeeee;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .answer {
+            display: none;
+            padding: 10px;
+        }
+
+        input {
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Frequently Asked Questions</h1>
+
+    <section>
+        <div class="question">What is HTML?</div>
+        <div class="answer">
+            <p>HTML is used to structure web pages.</p>
+            <input type="text" placeholder="Your feedback">
+        </div>
+
+        <div class="question">What is CSS?</div>
+        <div class="answer">
+            <p>CSS is used to style web pages.</p>
+            <input type="text" placeholder="Your feedback">
+        </div>
+
+        <div class="question">What is JavaScript?</div>
+        <div class="answer">
+            <p>JavaScript adds interactivity to websites.</p>
+            <input type="text" placeholder="Your feedback">
+        </div>
+
+        <div class="question">What is jQuery?</div>
+        <div class="answer">
+            <p>jQuery is a JavaScript library.</p>
+            <input type="text" placeholder="Your feedback">
+        </div>
+
+        <div class="question">What is Bootstrap?</div>
+        <div class="answer">
+            <p>Bootstrap is a CSS framework.</p>
+            <input type="text" placeholder="Your feedback">
+        </div>
+    </section>
+</body>
+</html>

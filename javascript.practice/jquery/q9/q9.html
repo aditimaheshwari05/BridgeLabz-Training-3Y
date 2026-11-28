@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi jQuery Widgets</title>
+
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q9.js" defer></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .widget {
+            border: 1px solid gray;
+            padding: 20px;
+            margin: 15px;
+            position: relative;
+        }
+
+        .active {
+            background: lightblue;
+        }
+
+        #carousel {
+            font-size: 22px;
+            background: lightyellow;
+            padding: 20px;
+        }
+
+        #modal {
+            display: none;
+            background: lightgreen;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: black;
+            color: white;
+            padding: 5px;
+            border-radius: 5px;
+            top: 0;
+            right: 0;
+        }
+
+        button {
+            padding: 10px;
+            margin: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Dashboard</h1>
+
+    <div class="widget" id="carousel">
+        <h2>Carousel</h2>
+        <p id="slide">Welcome to Dashboard</p>
+    </div>
+
+    <div class="widget" data-info="This is the notification widget">
+        <h2>Notification Widget</h2>
+        <button id="showModal">Show Notification</button>
+    </div>
+
+    <div id="modal">
+        <h2>Notification</h2>
+        <p>You have a new notification!</p>
+        <button id="closeModal">Close</button>
+    </div>
+
+    <div class="widget" data-info="This is the profile widget">
+        <h2>Profile Widget</h2>
+        <p>Manage your profile here.</p>
+    </div>
+
+    <div class="widget" data-info="This is the settings widget">
+        <h2>Settings Widget</h2>
+        <p>Manage dashboard settings.</p>
+    </div>
+
+    <div class="widget" data-info="This is the reports widget">
+        <h2>Reports Widget</h2>
+        <p>View your reports here.</p>
+    </div>
+
+    <button id="highlightWidget">Highlight Active Widget</button>
+
+</body>
+</html>
